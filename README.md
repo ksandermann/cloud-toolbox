@@ -67,15 +67,16 @@ For a list of tooling available in version *complete*, but not in *base*, please
 Version *minimal* is built on top of alpine and contains a minimal set of tools, meant to be used within automation with minimal vulnerabilities.
 
 ## version history
-latest=2026-12-07_base
+latest=2026-12-11_base
 
-project=2026-12-07_base
+project=2026-12-11_base
 
-complete=2026-12-07_complete
+complete=2026-12-11_complete
 
 
 | RELEASE             | UBUNTU | DOCKER   | KUBECTL | HELM   | TERRAFORM | AZ CLI | OPENSSH | CRICTL | VELERO | SENTINEL | STERN  | KUBELOGIN | OC CLI  | AWS CLI  | GCLOUD CLI | ANSIBLE | JINJA2 | VAULT  |
 |---------------------|--------|----------|---------|--------|-----------|--------|---------|--------|--------|----------|--------|-----------|---------|----------|------------|---------|--------|--------|
+| 2026-12-11_complete | 24.04  | 29.10.2   | 1.37.4  | 4.3.3 | 1.17.3     | 2.94.1 | 1:9.6p1-3ubuntu13.20   | 1.37.0 | 1.19.0 | 0.41.1   | 1.35.0 | 0.1.9     | 5.0.4 | 1.46.3  | 595.0.0-0    | 9.9.0   | 3.1.6  | 2.2.2 |
 | 2026-12-07_complete | 24.04  | 29.10.1   | 1.37.3  | 4.3.3 | 1.17.3     | 2.94.0 | 1:9.6p1-3ubuntu13.20   | 1.37.0 | 1.19.0 | 0.41.1   | 1.35.0 | 0.1.9     | 5.0.3 | 1.46.3  | 594.0.1-0    | 9.9.0   | 3.1.6  | 2.2.2 |
 | 2026-12-04_complete | 24.04  | 29.10.1   | 1.37.3  | 4.3.2 | 1.17.3     | 2.94.0 | 1:9.6p1-3ubuntu13.20   | 1.37.0 | 1.19.0 | 0.41.1   | 1.35.0 | 0.1.9     | 5.0.1 | 1.46.3  | 594.0.1-0    | 9.9.0   | 3.1.6  | 2.2.2 |
 | 2026-11-30_complete | 24.04  | 29.10.1   | 1.37.3  | 4.3.2 | 1.17.2     | 2.93.0 | 1:9.6p1-3ubuntu13.20   | 1.37.0 | 1.19.0 | 0.41.0   | 1.35.0 | 0.1.9     | 5.0.1 | 1.46.3  | 594.0.1-0    | 9.9.0   | 3.1.6  | 2.2.2 |
